@@ -1,0 +1,7 @@
+We extensively use Python static analysis and linting tools; ``prospector`` (`PyPI <https://pypi.python.org/pypi/prospector/>`_) is our preferred choice.
+
+Pull requests are checked via Landscape_.
+
+Documentation is written in `reStructuredText <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_.
+
+.. _Landscape: https://landscape.io
