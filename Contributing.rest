@@ -7,4 +7,6 @@ Pull requests are checked via Landscape_.
 
 Documentation is written in `reStructuredText <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_.
 
+We use AGPLv3+ for all our core projects.
+
 .. _Landscape: https://landscape.io
