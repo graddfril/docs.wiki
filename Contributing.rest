@@ -1,3 +1,6 @@
+Python
+------
+
 We extensively use Python static analysis and linting tools; ``prospector`` (`PyPI <https://pypi.python.org/pypi/prospector/>`_) is our preferred choice.
 
 Pull requests are checked via Landscape_.
