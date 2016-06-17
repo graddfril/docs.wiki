@@ -1,7 +1,9 @@
 Python
 ------
 
-We extensively use Python static analysis and linting tools; ``prospector`` (`PyPI <https://pypi.python.org/pypi/prospector/>`_) is our preferred choice.
+Our code style is PEP8 with 200 char line limit.
+
+We extensively use Python static analysis and linting tools; ``prospector`` (`PyPI <https://pypi.python.org/pypi/prospector/>`_) with ``pyroma`` and ``vulture`` is our preferred choice. Generally, ``veryhigh`` strictness setting is used.
 
 Pull requests are checked via Landscape_.
 
