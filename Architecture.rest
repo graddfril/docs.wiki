@@ -1,0 +1,11 @@
+*(This page is going to get fancy UML-ish pictures as soon as we properly figure them out)*
+
+We let Matrix.org (a federated pub-sub) handle data storage and auth for us. User allocates a Matrix room and specifies it in our clients. We call the Matrix server a *storage server*.
+
+There are two kinds of entities interacting with the server ("clients"): *grabber aggregators* and *analytics workers*.
+
+Grabber aggregators are per-device services which handle accumulation / buffering of grabbed data from grabbing modules and sending it to storage server. They should generally be granted append-only rights.
+
+Grabbing modules are very simple scripts which do only one thing: grab data and feed it to the aggregator.
+
+Analytics workers take events from the storage server and do some fun transforms or something to them. They should generally be granted read-only rights.
