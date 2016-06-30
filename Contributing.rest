@@ -7,6 +7,8 @@ We extensively use Python static analysis and linting tools; ``prospector`` (`Py
 
 ``yapf`` and ``prospector`` are run as pre-commit hooks; ``pre-commit`` is used to maintain these.
 
+``tox`` runs tests and manages venvs.
+
 Pull requests are checked via Landscape_.
 
 Documentation is written in `reStructuredText <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_.
