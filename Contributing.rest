@@ -5,6 +5,8 @@ Our code style is PEP8 with 200 char line limit. We use ``editorconfig`` (`confi
 
 We extensively use Python static analysis and linting tools; ``prospector`` (`PyPI <https://pypi.python.org/pypi/prospector/>`_) with ``pyroma`` and ``vulture`` is our preferred choice. Generally, ``veryhigh`` linting strictness setting is used. See `current reference config <https://github.com/graddfril/desktop.grabber-aggregator-refimpl/blob/master/.landscape.yml>`_ for more details.
 
+``yapf`` and ``prospector`` are run as pre-commit hooks; ``pre-commit`` is used to maintain these.
+
 Pull requests are checked via Landscape_.
 
 Documentation is written in `reStructuredText <http://docutils.sourceforge.net/docs/user/rst/quickref.html>`_.
